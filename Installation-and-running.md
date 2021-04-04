@@ -16,7 +16,7 @@
 - After building server will start
 
 #### Nodemon way:
-- Type `npm debug` in console
+- Type `npm run-script debug` in console
 - Wait for it
 - After a while server will start working
 
