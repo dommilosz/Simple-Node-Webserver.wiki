@@ -1,6 +1,9 @@
 #JSUTILS
 jsutils.js is a javascript script containing all the utilities to make creating frontend easier.
 
+### Implementation:
+In your frontend html file use `<script src="/jsu.js"></script>`
+
 ### The functions:
 
 * checkAdminPerms() - returns bool value indicating account type.
@@ -22,3 +25,4 @@ jsutils.js is a javascript script containing all the utilities to make creating 
 * XHRGet(url) - makes xmlHttpRequest to url
 * checkPermission(perms,perm) - checks that perms have access to perm
 * checkPerm(uperm,perm) - checks that user with perms[] permissions have access to perm
+

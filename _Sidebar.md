@@ -1,4 +1,4 @@
-Documentation Contents:
+####Documentation Contents:
 * [[Home]]
 * [[Installation-and-running]]
 * [[Logging-In]]
@@ -8,3 +8,10 @@ Documentation Contents:
     * [[fileHost]]
     * [[hashesPanel]]
 * [[JSUtils]]
+
+###### Functions descriptions:
+* [[Webserver.ts]]
+* [[AuthHandler.ts]]
+* [[configHandler.ts]]
+* [[endpoints.ts]]
+* [[fileStorage.ts]]
