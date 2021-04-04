@@ -19,7 +19,7 @@ After first run in main folder should appear files directory. Config file (confi
 ```
 
 ### Options to configure:
-- `auth.token_lifetime` [secounds]: Lifetime of created token in login page. After this time token would be expired and cannot be used anymore.
+- `auth.token_lifetime` [seconds]: Lifetime of created token in login page. After this time token would be expired and cannot be used anymore.
 - `auth.invalidTimeout` [ms]: Timeout after entering wrong password. User have to wait until it passes.
 - `ports.web` [port]: Port on which the webserver is running.
 - `openBrowserOnStart` [boolean]: Should server open browser with it's localhost adress.
