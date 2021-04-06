@@ -7,6 +7,7 @@
     * [[accountAuth]]
     * [[fileHost]]
     * [[hashesPanel]]
+    * [[httpHandler]]
 * [[JSUtils]]
 
 ###### Functions descriptions:
